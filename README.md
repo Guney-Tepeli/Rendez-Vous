@@ -16,8 +16,9 @@ questions), 23 pronunciation cards, 124 daily sentences.
 "About" box). Nothing to install: a current Safari (15.4+, macOS Monterey or
 later) or Chrome is enough. Progress is saved in that browser only.
 
-**As a Mac app:** `Rendez-Vous.app` in the repo root. Double-click it in
-Finder; it runs without a server or a browser (macOS 11 or later, Apple
+**As a Mac app:** download `Rendez-Vous-macOS.zip` from the
+[latest release](https://github.com/Guney-Tepeli/Rendez-Vous/releases/latest),
+unzip it and double-click `Rendez-Vous.app` in Finder; it runs without a server or a browser (macOS 11 or later, Apple
 silicon and Intel). The app is not signed by a developer, so if macOS says
 it cannot be opened, right-click it and choose Open once. Progress in the
 app is separate from progress in the browser.
@@ -57,8 +58,9 @@ Pushes to `main` are built, tested and published by `.github/workflows/deploy.ym
 
 ---
 
-**Türkçe kısa:** Siteyi açıp kullan; kurulum gerekmez. Mac'te repodaki
-`Rendez-Vous.app`'e çift tıkla (ilk açılışta açılmazsa sağ tık → Aç).
+**Türkçe kısa:** Siteyi açıp kullan; kurulum gerekmez. Mac'te
+[son sürümden](https://github.com/Guney-Tepeli/Rendez-Vous/releases/latest)
+`Rendez-Vous-macOS.zip`'i indir, açıp `Rendez-Vous.app`'e çift tıkla (ilk açılışta açılmazsa sağ tık → Aç).
 Geliştirmek için Node 20.19+ kur, `npm install`, `npm run dev`. Kod ya da
 içerik değişince uygulamayı `./mac/build.sh` ile yeniden derle. Değişiklikten
 önce `CLAUDE.md`'yi oku.

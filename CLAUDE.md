@@ -194,8 +194,12 @@ the model's knowledge. See Open.
   (200 at 15, 150 at 20).
 - Bundle is 3.5 MB (1.1 MB gzipped, measured 12 Nov 2026) because all vocabulary is bundled.
 - An LLM answer judge (option B) is not built.
-- `Rendez-Vous.app` in the repo is a build artifact: it must be rebuilt with
-  `mac/build.sh` after code or content changes, or it shows old content.
+- `Rendez-Vous.app` is a build artifact and is no longer tracked in git
+  (18 Dec 2026): `mac/build.sh` builds it locally, and the distributed copy is
+  `Rendez-Vous-macOS.zip` on GitHub Releases (`v1.0.0`). After code or content
+  changes, rebuild, zip with `ditto -c -k --keepParent Rendez-Vous.app
+  Rendez-Vous-macOS.zip` and upload a new release, or the download shows old
+  content.
   Not checked: opening a downloaded copy on another Mac (Gatekeeper).
 - Browser check (11 Nov 2026): reading module (translation toggle, right /
   wrong marking, score), choice exercise, 3 examples on the card back, day
